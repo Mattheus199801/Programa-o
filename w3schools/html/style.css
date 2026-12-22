@@ -52,3 +52,115 @@ mark{
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 1.1em;
 }
+
+.Tomato {
+    color: #ff6347;
+    font-size: 2em;
+    background-color: #000000;
+    border: 2px solid #ff0000;
+    display: block;
+    width: fit-content;
+    padding: 4px 8px;
+    margin: 4px 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+}
+
+.Orange {
+    color: #ffa500;
+    font-size: 2em;
+    background-color: #000000;
+    border: 2px solid #ff0000;
+    display: block;
+    width: fit-content;
+    padding: 4px 8px;
+    margin: 4px 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+}
+
+.DodgerBlue {
+    color: #1e90ff;
+    font-size: 2em;
+    background-color: #000000;
+    border: 2px solid #ff0000;
+    display: block;
+    width: fit-content;
+    padding: 4px 8px;
+    margin: 4px 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+}
+
+.MediumSeaGreen {
+    color: #3cb371;
+    font-size: 2em;
+    background-color: #000000;
+    border: 2px solid #ff0000;
+    display: block;
+    width: fit-content;
+    padding: 4px 8px;
+    margin: 4px 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+}
+
+.Gray {
+    color: #808080;
+    font-size: 2em;
+    background-color: #000000;
+    border: 2px solid #ff0000;
+    display: block;
+    width: fit-content;
+    padding: 4px 8px;
+    margin: 4px 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+}
+
+.SlateBlue {
+    color: #6a5acd;
+    font-size: 2em;
+    background-color: #000000;
+    border: 2px solid #ff0000;
+    display: block;
+    width: fit-content;
+    padding: 4px 8px;
+    margin: 4px 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+}
+
+.Violet {
+    color: #ee82ee;
+    font-size: 2em;
+    background-color: #000000;
+    border: 2px solid #ff0000;
+    display: block;
+    width: fit-content;
+    padding: 4px 8px;
+    margin: 4px 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+}
+
+.LightGray {
+    color: #d3d3d3;
+    font-size: 2em;
+    background-color: #000000;
+    border: 2px solid #ff0000;
+    display: block;
+    width: fit-content;
+    padding: 4px 8px;
+    margin: 4px 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+}
