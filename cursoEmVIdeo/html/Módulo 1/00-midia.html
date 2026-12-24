@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+    <title>Teste com Midias no site</title>
+</head>
+<body>
+    <h1>Teste com midias no site</h1>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Veritatis sed fugiat ratione excepturi aliquam exercitationem numquam labore provident? Quas est adipisci molestiae aperiam at culpa a modi error quis? Sed?</p>
+    <h2>Teste com imagem</h2>
+    <p>Analise o teste abaixo com imagem</p>
+        <picture>
+            <source media="(max-width: 750px)" srcset="img/p.jpeg" type="image/jpeg">
+            <source media="(max-width: 1050px)" srcset="img/m.jpeg" type="image/jpeg">
+            <img src="img/g.jpeg" alt="Imagem flexível" style="max-width: 100%; height: auto;">       
+        </picture>
+    <h2>Teste com audio</h2>
+    <p>Analise o teste abaixo com audio</p>
+        <audio preload="metadata"  controls >
+            <source src="midia/Bounce It - Silent Partner.mp3" type="audio/mpeg">
+            <source src="midia/Bounce-It-Silent-Partner.ogg" type="audio/ogg">
+            <source src="midia/Bounce-It-Silent-Partner.wav" type="audio/wav">
+            <p>Seu navegador não tem compatibilidade com reprodução de <audio src=""></audio>.</p>
+        </audio>
+    <h2>Teste com vídeo</h2>
+    <p>Analise o teste abaixo com Vídeo</p>
+        <video width="300" poster="midia/capa_dia.jpeg" controls  >
+        <source src="midia/Ceu nortuno.mp4" type="video/mp4">
+        <source src="midia/Ceu nortuno.mov" type="video/mov">
+        <source src="midia/Ceu nortuno.webm" type="video/webm">
+        <source src="midia/Ceu nortuno.ogv" type="video/ogv">
+        <p>Seu navegador não tem compatibilidade com reprodução de vídeos.</p>
+        </video>
+        
+</body>
+</html>
