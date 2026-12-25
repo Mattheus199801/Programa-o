@@ -1,0 +1,33 @@
+@charset "UTF-8";
+
+.centralizar{
+    text-align: center;
+}
+
+body{
+    background-color: rgba(26, 25, 25, 0.336);
+}
+
+.centralizar iframe {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+}
+
+.grade-videos{
+    display: grid;
+    grid-template-columns:repeat(2, minmax(0,320px));
+    gap: 12px;
+    justify-content: center;
+    margin: 24px auto;
+}
+.grade-videos img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.grade-videos a{
+    display: inline-block;
+    margin: 10px 0 18px;
+}
