@@ -1,0 +1,11 @@
+@charset "UTF-8";
+
+body{
+    text-align: justify;
+}
+
+.externo{
+    color: #7fff00;
+    background-color: #000000;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
