@@ -1,0 +1,19 @@
+@charset "UTF-8";
+
+body{
+    background-color: #F2F1EE;
+    font-family: system-ui;
+
+}
+.titulo01{
+    font-size: 80px;
+    text-align: center;
+}
+.paragrafo01{
+    text-align: center;
+    color: #808080;
+}
+
+.aredondar{
+    border-radius: 20px;
+}
