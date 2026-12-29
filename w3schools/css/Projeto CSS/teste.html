@@ -1,0 +1,125 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wander, a Travel Journal</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a class="logo" href="#">Wander</a>
+    <a class="active" href="#places">Places</a>
+    <a href="#itinerary">Trips</a>
+    <a href="#packing">Packing</a>
+    <a href="#subscribe">Subscribe</a>
+  </nav>
+
+  <header id="hero">
+    <p class="kicker">A travel journal</p>
+    <h1>See the world, one city at a time</h1>
+    <p>Stories, tips and photos from Kai's trips around the world.</p>
+    <a class="button" href="#places">Start exploring</a>
+  </header>
+
+  <main>
+    <section class="section" id="story">
+      <h2>Why I travel</h2>
+      <p class="intro">Three years ago I sold my car, bought a backpack, and took a train to the sea. I have not stopped since.</p>
+      <p>Here I share the places I love, what I pack, and how to plan a trip without stress.</p>
+    </section>
+
+    <section class="section" id="places">
+      <h2>Favorite places</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="https://www.w3schools.com/w3images/cinqueterre.jpg" alt="Cinque Terre">
+          <span class="badge">Top pick</span>
+          <p class="country">Italy</p>
+          <h3>Cinque Terre</h3>
+          <p>Five colorful villages on the cliffs by the sea.</p>
+        </div>
+        <div class="card">
+          <img src="https://www.w3schools.com/w3images/paris.jpg" alt="Paris">
+          <p class="country">France</p>
+          <h3>Paris</h3>
+          <p>Croissants for breakfast, and the Eiffel Tower at night.</p>
+        </div>
+        <div class="card">
+          <img src="https://www.w3schools.com/w3images/london2.jpg" alt="London">
+          <p class="country">England</p>
+          <h3>London</h3>
+          <p>Red buses, old bridges, and a museum on every corner.</p>
+        </div>
+        <div class="card">
+          <img src="https://www.w3schools.com/w3images/mountains2.jpg" alt="The Alps">
+          <span class="badge">New</span>
+          <p class="country">Austria</p>
+          <h3>The Alps</h3>
+          <p>Clean air, green valleys, and snow in July.</p>
+        </div>
+        <div class="card">
+          <img src="https://www.w3schools.com/w3images/pisa.jpg" alt="Pisa">
+          <p class="country">Italy</p>
+          <h3>Pisa</h3>
+          <p>Yes, it really leans. Yes, I took the photo.</p>
+        </div>
+        <div class="card">
+          <img src="https://www.w3schools.com/w3images/sanfran.jpg" alt="San Francisco">
+          <p class="country">USA</p>
+          <h3>San Francisco</h3>
+          <p>Steep streets, cable cars, and fog at sunset.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="itinerary">
+      <h2>Italy in 7 days</h2>
+      <table>
+        <tr><th>Day</th><th>Place</th><th>Do not miss</th></tr>
+        <tr><td>1 and 2</td><td>Rome</td><td>The Colosseum at sunrise</td></tr>
+        <tr><td>3</td><td>Florence</td><td>Gelato on the old bridge</td></tr>
+        <tr><td>4</td><td>Pisa</td><td>The leaning tower photo</td></tr>
+        <tr><td>5 and 6</td><td>Cinque Terre</td><td>The hike between the villages</td></tr>
+        <tr><td>7</td><td>Milan</td><td>The cathedral roof</td></tr>
+      </table>
+    </section>
+
+    <section class="section" id="packing">
+      <h2>My packing list</h2>
+      <ul class="checklist">
+        <li>Passport</li>
+        <li>Camera</li>
+        <li>Adapter</li>
+        <li>Good shoes</li>
+        <li>Notebook</li>
+        <li>Rain jacket</li>
+      </ul>
+    </section>
+
+    <section class="section" id="quote">
+      <blockquote>The world is a book, and those who do not travel read only one page.</blockquote>
+      <p class="author">Saint Augustine</p>
+    </section>
+
+    <section class="section" id="subscribe">
+      <h2>Get new stories</h2>
+      <p>One email a month. No spam, only travel.</p>
+      <form action="/action_page.php">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com">
+        <input type="submit" value="Subscribe">
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made by Kai while learning CSS at W3Schools.</p>
+  </footer>
+
+</body>
+</html>

@@ -188,3 +188,70 @@ mark{
     color: #030303;
     
 }
+
+.h101{
+    text-align: center;
+    text-transform: uppercase;
+    color: #4caf50;
+}
+.p01{
+    text-align: justify;
+    text-indent: 50px;
+    letter-spacing: 3px;
+    color: #2020c6;
+}
+
+.a01{
+    text-decoration: none;
+    color: #ff0000;
+}
+.div01{
+    border: 1px solid #808080;
+    padding: 8px;
+}
+.bo01{
+    background-color: #add8e6;
+
+}
+.centro{
+    text-align: center;
+    color: #001aff;
+    font-size: 30px;
+}
+.esquerda{
+    text-align: left;
+    color: #001aff;
+    font-size: 30px;
+}
+.direita{
+    text-align: right;
+    color: #001aff;
+    font-size: 30px;
+}
+.div02{
+    border:  2px dashed #15ff00;
+    padding: 10px;
+    width: 200px;
+    height: 200px;
+    text-align: justify;
+}
+
+img.a {
+  vertical-align: baseline;
+}
+
+img.b {
+  vertical-align: text-top;
+}
+
+img.c {
+  vertical-align: text-bottom;
+}
+
+img.d {
+  vertical-align: sub;
+}
+
+img.e {
+  vertical-align: super;
+}
