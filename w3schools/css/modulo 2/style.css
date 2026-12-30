@@ -237,21 +237,129 @@ mark{
 }
 
 img.a {
-  vertical-align: baseline;
+    vertical-align: baseline;
 }
 
 img.b {
-  vertical-align: text-top;
+    vertical-align: text-top;
 }
 
 img.c {
-  vertical-align: text-bottom;
+    vertical-align: text-bottom;
 }
 
 img.d {
-  vertical-align: sub;
+    vertical-align: sub;
 }
 
 img.e {
-  vertical-align: super;
+    vertical-align: super;
+}
+.sobrelinhado{
+    text-decoration: overline;
+    text-decoration-color: #ff0000;
+}
+.riscado{
+    text-decoration: line-through;
+    text-decoration-color: #001aff;
+}
+.sublinhado{
+    text-decoration: underline;
+    text-decoration-color: #008000;
+}
+.Decoração{
+    text-decoration: overline underline;
+    text-decoration-color: #2020c6;
+}
+.t1{
+    text-decoration-line: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: auto;
+}
+.t2{
+    text-decoration-line: underline;
+    text-decoration-style: double;
+    text-decoration-thickness: 2.5px;
+}
+.t3{
+    text-decoration-line: underline;
+    text-decoration-style: dotted;
+    text-decoration-thickness: 2.5px;
+}
+.p1{
+    text-decoration-line: underline;
+    text-decoration-style: dashed;
+    text-decoration-thickness: 2.5p;
+}
+.p2{
+    text-decoration-line: underline;
+    text-decoration-style: wavy;
+    text-decoration-thickness: 2.5p;
+}
+.p3{
+    text-decoration-line: underline;
+    text-decoration-color: #ff0000;
+    text-decoration-style: wavy;
+    text-decoration-thickness: 2.5p;
+}
+.a1{
+    text-decoration:  #ff0000 dashed 3px none;
+}
+
+.maiuscula{
+    text-transform: uppercase;
+}
+.minuscula{
+    text-transform: lowercase;
+}
+.EmM{
+    text-transform: capitalize;
+}
+.recuo1{
+    text-indent: 50px;
+}
+.espaco1{
+letter-spacing: 5px;
+}
+.espaco2{
+letter-spacing: -2px;
+}
+.pp{
+    line-height: 0.7;
+}
+.pg{
+    line-height: 1.8;
+}
+.one{
+    word-spacing: 10px;
+}
+.two{
+    word-spacing: -2px;
+}
+.quebra{
+    white-space: pre-wrap;
+}
+.sombra1{
+    text-shadow: 2px 2px;
+}
+.sombra2{
+    text-shadow: 2px 2px #ff0000;
+}
+.sombra3{
+    text-shadow: 2px 2px 5px #ff0000;
+}
+.sombra4{
+    color: #ffffff;
+    text-shadow: 2px 2px 5px #000000;
+}
+.sombra5{
+    text-shadow: 0 0 3px #ff0000;
+}
+.sombra6{
+    text-shadow: 0 0 3px #ff0000 ,
+    0 0 5px #0000ff;
+}
+.sombra7{
+    color: #ffffff;
+    text-shadow: 1px 1px 2px #000000 , 0 0 25px #0000ff , 0 0 5px #ff0000;
 }
