@@ -363,3 +363,53 @@ letter-spacing: -2px;
     color: #ffffff;
     text-shadow: 1px 1px 2px #000000 , 0 0 25px #0000ff , 0 0 5px #ff0000;
 }
+.font1{
+    font-family: 'Times New Roman', Times, serif;
+}
+.font2{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.font3{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.font4{
+    font-family:'Times New Roman';
+}
+.font5{
+    font-family: arial, sans-serif;
+}
+.font6{
+    font-family: verdana, sans-serif;
+}
+.font7{
+    font-family: monospace;
+}
+.font8{
+    font-style: normal;
+    font-weight: normal;
+}
+.font9{
+    font-style: italic;
+    font-weight: lighter;
+}
+.font10{
+    font-style: oblique;
+    font-weight: bold;
+    font-variant: small-caps;
+}
+.font11{
+    font-style: inherit;
+    font-weight:900 ;
+    font-variant: normal;
+}
+.font12{
+    font-size: 2em;
+    font-family: "Audiowide", sans-serif;
+    font-size: 30px;
+    text-shadow: 3px 3px 3px
+}
+.font13{
+    font-family: "sofia", sans-serif;
+    font-size: 30px;
+    text-shadow: 3px 3px 3px
+}
